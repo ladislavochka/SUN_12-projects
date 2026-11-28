@@ -18,7 +18,7 @@ MUTED     = (167, 156, 201)
 LIGHT     = (245, 236, 255)
 
 try:
-    image_hamster = pygame.image.load("SUN_12/Dima/Hamster.png").convert_alpha()
+    image_hamster = pygame.image.load("SUN_12/Dima/sigma2.png").convert_alpha()
 except Exception:
     image_hamster = None
 
